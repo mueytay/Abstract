@@ -8,6 +8,7 @@ import java.util.List;
 public class ProductBasket {
     private Product[] products;
     private int count;
+    private int specialProductCount;
 
     public ProductBasket() {
         this.products = new Product[5];
@@ -44,8 +45,12 @@ public class ProductBasket {
 
         for (int i = 0; i < count; i++) {
             System.out.println(products[i].getName() + ":" + products[i].getPrice());
+            if (products[i].isSpecial()) {
+                specialProductCount++;
+            }
         }
         System.out.println("Итого" + getTotalCost());
+        System.out.println("Специальных товаров: "+specialProductCount);
     }
 
     public boolean presentsProduct(String name) {
@@ -57,11 +62,13 @@ public class ProductBasket {
         }
         return false;
     }
-    public void clean(){
-        for (int i=0;i<products.length;i++){
-            products[i]=null;
+
+    public void clean() {
+        for (int i = 0; i < products.length; i++) {
+            products[i] = null;
         }
-        count=0;
+        count = 0;
     }
+
 }
 
