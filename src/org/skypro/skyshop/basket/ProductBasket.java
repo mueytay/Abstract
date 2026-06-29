@@ -2,8 +2,7 @@ package org.skypro.skyshop.basket;
 
 import org.skypro.skyshop.product.Product;
 
-import java.util.ArrayList;
-import java.util.List;
+
 
 public class ProductBasket {
     private Product[] products;
@@ -14,7 +13,6 @@ public class ProductBasket {
         this.products = new Product[5];
         this.count = 0;
     }
-
 
     public boolean addProduct(Product product) {
         if (count >= 5) {

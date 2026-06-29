@@ -1,16 +1,20 @@
 package org.skypro.skyshop.product;
 
-public class FixPriceProduct extends Product{
-    private static  final  int FIXED_PRICE =90;
-    public  FixPriceProduct(String name){
+public class FixPriceProduct extends Product {
+    private static final int FIXED_PRICE = 90;
+
+    public FixPriceProduct(String name) {
         super(name);
+
     }
+
     @Override
-    public int getPrice(){
+    public int getPrice() {
         return FIXED_PRICE;
     }
+
     @Override
-public boolean isSpecial(){
+    public boolean isSpecial() {
         return true;
     }
 }

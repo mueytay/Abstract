@@ -10,12 +10,11 @@ public abstract class Product {
 
     public String getName() {
         return name;
-
     }
 
     public abstract int getPrice();
 
-public abstract  boolean isSpecial();
+    public abstract boolean isSpecial();
 }
 
 
