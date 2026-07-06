@@ -12,6 +12,7 @@ public class ProductBasket {
     public ProductBasket() {
         this.products = new Product[5];
         this.count = 0;
+
     }
 
     public boolean addProduct(Product product) {

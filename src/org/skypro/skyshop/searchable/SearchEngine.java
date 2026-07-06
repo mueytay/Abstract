@@ -6,6 +6,7 @@ public class SearchEngine {
     private int currentindex=0;
 
     public SearchEngine(int size){
+
         this.items =new Searchable[size];
     }
     public Searchable[] search(String searchTherm){
